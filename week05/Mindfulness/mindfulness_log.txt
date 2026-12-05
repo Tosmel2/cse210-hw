@@ -1,0 +1,4 @@
+Breathing:1
+Reflecting:0
+Listing:1
+Grounding:1
